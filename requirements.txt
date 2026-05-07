@@ -1,0 +1,12 @@
+# LCIA — Lexical Code Integrity Analyzer
+# Streamlit-based Code Plagiarism Analyzer
+
+streamlit>=1.32.0
+scikit-learn>=1.4.0
+numpy>=1.26.0
+pandas>=2.2.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.19.0
+fpdf2>=2.7.0
+pygments>=2.17.0
